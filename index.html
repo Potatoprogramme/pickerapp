@@ -184,10 +184,6 @@
             the suspense, and let the wall decide.
           </p>
         </div>
-        <div class="round-badge" aria-label="Names left">
-          <span>NAMES LEFT</span>
-          <strong id="namesRemaining">00</strong>
-        </div>
       </section>
 
       <section class="workspace" aria-label="Name picker">
@@ -308,29 +304,37 @@
           </button>
         </aside>
 
-        <section class="wall-panel">
-          <div class="wall-toolbar">
-            <div>
-              <p class="section-label">The wall</p>
-              <h2>Everyone's in the mix</h2>
-            </div>
-            <div class="wall-status" id="wallStatus">
-              <span class="status-dot"></span
-              ><span id="statusText">Waiting for names</span>
+        <div class="wall-column">
+          <div class="wall-count-row">
+            <div class="wall-count-badge" aria-label="Names left">
+              <span>NAMES LEFT</span>
+              <strong id="namesRemaining">00</strong>
             </div>
           </div>
-          <div id="nameWall" class="name-wall" aria-live="polite">
-            <div class="empty-state">
-              <span class="empty-icon" aria-hidden="true">✦</span>
-              <strong>Your names will show up here</strong>
-              <span>Add a few participants to get started.</span>
+          <section class="wall-panel">
+            <div class="wall-toolbar">
+              <div>
+                <p class="section-label">The wall</p>
+                <h2>Everyone's in the mix</h2>
+              </div>
+              <div class="wall-status" id="wallStatus">
+                <span class="status-dot"></span
+                ><span id="statusText">Waiting for names</span>
+              </div>
             </div>
-          </div>
-          <div class="wall-footer">
-            <span><span class="key-hint">SPACE</span> to pick</span>
-            <span id="wallCount">0 participants</span>
-          </div>
-        </section>
+            <div id="nameWall" class="name-wall" aria-live="polite">
+              <div class="empty-state">
+                <span class="empty-icon" aria-hidden="true">✦</span>
+                <strong>Your names will show up here</strong>
+                <span>Add a few participants to get started.</span>
+              </div>
+            </div>
+            <div class="wall-footer">
+              <span><span class="key-hint">SPACE</span> to pick</span>
+              <span id="wallCount">0 participants</span>
+            </div>
+          </section>
+        </div>
       </section>
 
       <footer class="footer">

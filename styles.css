@@ -109,3 +109,10 @@ textarea:focus, select:focus, .preset-save-row input:focus { border-color: var(-
 .name-tile { white-space: nowrap; overflow-wrap: normal; }
 .name-wall.scattered .name-tile { overflow-wrap: normal; }
 .winner-card h2 { white-space: nowrap; overflow-wrap: normal; }
+.name-wall, .name-wall.columnized { min-height: max(560px, var(--wall-height, 560px)); }
+.wall-column { display: flex; min-width: 0; flex-direction: column; gap: 10px; }
+.wall-count-row { display: flex; justify-content: flex-end; }
+.wall-count-badge { display: inline-flex; align-items: baseline; gap: 9px; border: 1px solid #d5e5d2; border-radius: 999px; padding: 5px 12px; color: var(--muted); background: #edf3e9; white-space: nowrap; }
+.wall-count-badge span { font-size: 10px; font-weight: 700; letter-spacing: .1em; }
+.wall-count-badge strong { color: var(--ink); font-family: "Space Grotesk", sans-serif; font-size: clamp(20px, 2vw, 26px); line-height: 1; }
+.workspace.sidebar-collapsed { padding-top: 0; }
