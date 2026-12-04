@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#173a2d" />
+    <title>Namewave — random name picker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Mountains+of+Christmas:wght@400;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div
+      class="christmas-tree"
+      role="img"
+      aria-label="Christmas tree with colorful baubles and lights, topped with the NEUCA wordmark"
+    >
+      <span class="tree-star"><span>NUECA</span></span>
+      <span class="tree-canopy">
+        <i class="tree-garland garland-top"></i>
+        <i class="tree-garland garland-middle"></i>
+        <i class="tree-garland garland-bottom"></i>
+        <i class="tree-bauble bauble-red" style="left: 31%; top: 24%"></i>
+        <i class="tree-bauble bauble-gold" style="left: 63%; top: 29%"></i>
+        <i class="tree-bauble bauble-blue" style="left: 45%; top: 39%"></i>
+        <i class="tree-bauble bauble-gold" style="left: 54%; top: 17%"></i>
+        <i class="tree-bauble bauble-blue" style="left: 47%; top: 9%"></i>
+        <i class="tree-bauble bauble-red" style="left: 62%; top: 20%"></i>
+        <i class="tree-bauble bauble-gold" style="left: 42%; top: 26%"></i>
+        <i class="tree-bauble bauble-blue" style="left: 57%; top: 28%"></i>
+        <i class="tree-bauble bauble-red" style="left: 39%; top: 33%"></i>
+        <i class="tree-bauble bauble-gold" style="left: 68%; top: 43%"></i>
+        <i class="tree-bauble bauble-red" style="left: 58%; top: 49%"></i>
+        <i class="tree-bauble bauble-red" style="left: 24%; top: 53%"></i>
+        <i class="tree-bauble bauble-gold" style="left: 72%; top: 57%"></i>
+        <i class="tree-bauble bauble-blue" style="left: 34%; top: 61%"></i>
+        <i class="tree-bauble bauble-gold" style="left: 57%; top: 66%"></i>
+        <i class="tree-bauble bauble-blue" style="left: 48%; top: 67%"></i>
+        <i class="tree-bauble bauble-red" style="left: 35%; top: 78%"></i>
+        <i class="tree-bauble bauble-red" style="left: 77%; top: 73%"></i>
+        <i class="tree-bauble bauble-blue" style="left: 23%; top: 76%"></i>
+        <i class="tree-bauble bauble-gold" style="left: 62%; top: 83%"></i>
+        <i class="tree-bauble bauble-gold" style="left: 48%; top: 89%"></i>
+        <i
+          class="tree-light light-gold"
+          style="left: 48%; top: 13%; --delay: -0.2s"
+        ></i>
+        <i
+          class="tree-light light-red"
+          style="left: 39%; top: 27%; --delay: -0.8s"
+        ></i>
+        <i
+          class="tree-light light-green"
+          style="left: 68%; top: 38%; --delay: -0.5s"
+        ></i>
+        <i
+          class="tree-light light-blue"
+          style="left: 30%; top: 44%; --delay: -1s"
+        ></i>
+        <i
+          class="tree-light light-gold"
+          style="left: 56%; top: 50%; --delay: -0.3s"
+        ></i>
+        <i
+          class="tree-light light-red"
+          style="left: 78%; top: 64%; --delay: -0.7s"
+        ></i>
+        <i
+          class="tree-light light-green"
+          style="left: 19%; top: 67%; --delay: -0.4s"
+        ></i>
+        <i
+          class="tree-light light-blue"
+          style="left: 42%; top: 76%; --delay: -0.9s"
+        ></i>
+        <i
+          class="tree-light light-gold"
+          style="left: 68%; top: 91%; --delay: -0.1s"
+        ></i>
+        <i
+          class="tree-light light-red"
+          style="left: 43%; top: 20%; --delay: -0.6s"
+        ></i>
+        <i
+          class="tree-light light-green"
+          style="left: 57%; top: 25%; --delay: -0.3s"
+        ></i>
+        <i
+          class="tree-light light-blue"
+          style="left: 25%; top: 34%; --delay: -0.7s"
+        ></i>
+        <i
+          class="tree-light light-gold"
+          style="left: 52%; top: 35%; --delay: -0.1s"
+        ></i>
+        <i
+          class="tree-light light-red"
+          style="left: 76%; top: 47%; --delay: -0.9s"
+        ></i>
+        <i
+          class="tree-light light-green"
+          style="left: 42%; top: 46%; --delay: -0.5s"
+        ></i>
+        <i
+          class="tree-light light-blue"
+          style="left: 22%; top: 58%; --delay: -0.2s"
+        ></i>
+        <i
+          class="tree-light light-gold"
+          style="left: 62%; top: 56%; --delay: -0.8s"
+        ></i>
+        <i
+          class="tree-light light-red"
+          style="left: 84%; top: 71%; --delay: -0.4s"
+        ></i>
+        <i
+          class="tree-light light-green"
+          style="left: 31%; top: 73%; --delay: -0.6s"
+        ></i>
+        <i
+          class="tree-light light-blue"
+          style="left: 53%; top: 79%; --delay: -0.3s"
+        ></i>
+        <i
+          class="tree-light light-gold"
+          style="left: 16%; top: 82%; --delay: -1s"
+        ></i>
+        <i
+          class="tree-light light-red"
+          style="left: 75%; top: 85%; --delay: -0.7s"
+        ></i>
+        <i
+          class="tree-light light-green"
+          style="left: 39%; top: 91%; --delay: -0.2s"
+        ></i>
+        <i
+          class="tree-light light-green"
+          style="left: 47%; top: 7%; --delay: -0.5s"
+        ></i>
+        <i
+          class="tree-light light-blue"
+          style="left: 60%; top: 11%; --delay: -0.9s"
+        ></i>
+        <i
+          class="tree-light light-red"
+          style="left: 38%; top: 17%; --delay: -0.2s"
+        ></i>
+        <i
+          class="tree-light light-gold"
+          style="left: 69%; top: 23%; --delay: -0.6s"
+        ></i>
+        <i
+          class="tree-light light-blue"
+          style="left: 28%; top: 28%; --delay: -0.3s"
+        ></i>
+        <i
+          class="tree-light light-red"
+          style="left: 55%; top: 30%; --delay: -0.8s"
+        ></i>
+      </span>
+      <span class="tree-trunk"></span>
+    </div>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Namewave home">
+          <span class="brand-mark" aria-hidden="true"
+            ><i></i><i></i><i></i
+          ></span>
+          <span>namewave</span>
+        </a>
+        <p class="topbar-note"><span class="live-dot"></span> Ready to pick</p>
+      </header>
+
+      <section class="intro">
+        <div>
+          <p class="eyebrow">A little suspense goes a long way</p>
+          <h1>Make a name.<br /><em>Make it random.</em></h1>
+          <p class="intro-copy">
+            A playful way to pick someone from the crowd. Add your names, set
+            the suspense, and let the wall decide.
+          </p>
+        </div>
+        <div class="round-badge" aria-label="Names left">
+          <span>NAMES LEFT</span>
+          <strong id="namesRemaining">00</strong>
+        </div>
+      </section>
+
+      <section class="workspace" aria-label="Name picker">
+        <aside id="controlPanel" class="control-panel">
+          <button
+            id="sidebarToggle"
+            class="sidebar-toggle"
+            type="button"
+            aria-controls="controlPanel"
+            aria-expanded="true"
+          >
+            Hide controls
+          </button>
+          <div class="panel-heading">
+            <div>
+              <p class="section-label">01 / Participants</p>
+              <h2>Who's in?</h2>
+            </div>
+            <span class="count-pill"><span id="nameCount">0</span> names</span>
+          </div>
+
+          <label class="sr-only" for="namesInput">Participant names</label>
+          <textarea
+            id="namesInput"
+            rows="8"
+            spellcheck="false"
+            placeholder="Type names, one per line…&#10;&#10;Maya&#10;Jordan&#10;Avery"
+          ></textarea>
+          <p class="field-hint">Separate names with a new line or comma.</p>
+
+          <div class="preset-row">
+            <label class="sr-only" for="presetSelect">Name preset</label>
+            <select id="presetSelect">
+              <option value="">Load a preset…</option>
+            </select>
+            <button
+              id="deletePresetButton"
+              class="icon-button"
+              type="button"
+              aria-label="Delete selected preset"
+              disabled
+            >
+              ×
+            </button>
+          </div>
+          <div class="preset-save-row">
+            <label class="sr-only" for="presetNameInput">Preset name</label>
+            <input
+              id="presetNameInput"
+              type="text"
+              maxlength="40"
+              placeholder="Preset name"
+            />
+            <button id="savePresetButton" class="small-button" type="button">
+              Save preset
+            </button>
+          </div>
+
+          <label class="toggle-row layout-toggle">
+            <span>
+              <strong>Scattered layout</strong>
+              <small>Let the wall float freely</small>
+            </span>
+            <input id="layoutToggle" type="checkbox" checked />
+            <span class="toggle" aria-hidden="true"></span>
+          </label>
+
+          <div class="divider"></div>
+          <div class="panel-heading compact">
+            <div>
+              <p class="section-label">02 / Suspense</p>
+              <h2>Set the mood</h2>
+            </div>
+          </div>
+
+          <div class="duration-row">
+            <label for="durationInput">Picker duration</label>
+            <output id="durationOutput" for="durationInput">8 sec</output>
+          </div>
+          <input
+            id="durationInput"
+            class="range"
+            type="range"
+            min="3"
+            max="30"
+            step="1"
+            value="8"
+          />
+          <div class="range-labels">
+            <span>Quick</span><span>Maximum suspense</span>
+          </div>
+
+          <label class="sound-setting" for="winnerSoundSelect">
+            <span>Winner sound</span>
+            <select id="winnerSoundSelect">
+              <option value="fanfare">Achievement fanfare</option>
+              <option value="pwede">Pwede Nang Mangarap (Brass)</option>
+              <option value="frantic">Frantic Wobble</option>
+              <option value="t2jingle">T2 Jingle</option>
+            </select>
+          </label>
+
+          <label class="toggle-row">
+            <span>
+              <strong>Remove winner</strong>
+              <small>Keep them out of the next round</small>
+            </span>
+            <input id="removeWinner" type="checkbox" checked />
+            <span class="toggle" aria-hidden="true"></span>
+          </label>
+
+          <button id="pickButton" class="pick-button" type="button">
+            <span class="button-icon" aria-hidden="true">↗</span>
+            <span>Pick a name</span>
+          </button>
+          <button id="resetButton" class="text-button" type="button">
+            Reset participants
+          </button>
+        </aside>
+
+        <section class="wall-panel">
+          <div class="wall-toolbar">
+            <div>
+              <p class="section-label">The wall</p>
+              <h2>Everyone's in the mix</h2>
+            </div>
+            <div class="wall-status" id="wallStatus">
+              <span class="status-dot"></span
+              ><span id="statusText">Waiting for names</span>
+            </div>
+          </div>
+          <div id="nameWall" class="name-wall" aria-live="polite">
+            <div class="empty-state">
+              <span class="empty-icon" aria-hidden="true">✦</span>
+              <strong>Your names will show up here</strong>
+              <span>Add a few participants to get started.</span>
+            </div>
+          </div>
+          <div class="wall-footer">
+            <span><span class="key-hint">SPACE</span> to pick</span>
+            <span id="wallCount">0 participants</span>
+          </div>
+        </section>
+      </section>
+
+      <footer class="footer">
+        <span>NAMEWAVE / RANDOM NAME PICKER</span
+        ><span>Made for moments that matter</span>
+      </footer>
+    </main>
+
+    <div
+      id="winnerOverlay"
+      class="winner-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="winnerTitle"
+      hidden
+    >
+      <div class="winner-card">
+        <button
+          id="closeWinner"
+          class="close-button"
+          type="button"
+          aria-label="Close winner dialog"
+        >
+          ×
+        </button>
+        <p class="eyebrow">The wall has spoken</p>
+        <div class="winner-spark" aria-hidden="true">✦</div>
+        <p class="winner-kicker">Your winner is</p>
+        <h2 id="winnerTitle">—</h2>
+        <p id="winnerMessage">Congratulations!</p>
+        <button id="nextRoundButton" class="pick-button" type="button">
+          Next round <span class="button-icon" aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
