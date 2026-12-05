@@ -41,6 +41,9 @@ button { cursor: pointer; }
 .topbar { position: relative; padding-top: 16px; }
 .topbar::before { position: absolute; top: 0; right: 0; left: 0; height: 13px; background: linear-gradient(180deg, transparent 7px, #19743d 7px 8px, transparent 8px) 0 0 / 100% 13px no-repeat, radial-gradient(circle, #c8172c 0 3px, transparent 4px) 0 5px / 68px 13px repeat-x, radial-gradient(circle, #ffc928 0 3px, transparent 4px) 34px 5px / 68px 13px repeat-x; content: ""; pointer-events: none; }
 .app-shell { position: relative; z-index: 2; max-width: 1240px; margin: auto; padding: 28px 42px 24px; }
+.topbar-actions { display: flex; align-items: center; gap: 12px; }
+.topbar-note { margin-bottom: 0; }
+.fullscreen-toggle { padding: 8px 11px; white-space: nowrap; }
 .topbar, .wall-toolbar, .wall-footer, .duration-row, .range-labels, .footer { display: flex; align-items: center; justify-content: space-between; }
 .sidebar-toggle { display: block; margin: 0 0 20px; border: 1px solid var(--line); border-radius: 20px; padding: 8px 12px; color: var(--muted); background: var(--white); font-size: 11px; font-weight: 700; }.sidebar-toggle:hover { border-color: var(--purple); color: var(--purple); }
 .brand { color: var(--ink); display: inline-flex; gap: 10px; align-items: center; text-decoration: none; font-family: "Space Grotesk", sans-serif; font-size: 19px; font-weight: 700; letter-spacing: -.05em; }
@@ -56,7 +59,7 @@ h1 em { color: var(--purple); font-style: normal; } .intro-copy { max-width: 420
 .round-badge { display: grid; place-items: center; width: 96px; height: 96px; border: 2px solid #d5e5d2; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fffdf7, #e8f1df); box-shadow: inset 0 0 0 4px rgba(255, 255, 255, .72), 0 5px 16px rgba(44, 91, 56, .09); transform: rotate(9deg); }
 .round-badge span { align-self: end; color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .17em; }.round-badge strong { align-self: start; font-family: "Space Grotesk", sans-serif; font-size: 31px; letter-spacing: -.08em; }
 .workspace { position: relative; display: grid; grid-template-columns: 330px 1fr; gap: 20px; align-items: stretch; }
-.workspace.sidebar-collapsed { grid-template-columns: 1fr; padding-top: 56px; }.workspace.sidebar-collapsed .control-panel { position: absolute; top: 0; left: 0; z-index: 2; display: block; width: 0; min-width: 0; height: 0; overflow: visible; padding: 0; border: 0; background: transparent; box-shadow: none; }.workspace.sidebar-collapsed .control-panel > *:not(.sidebar-toggle) { display: none; }.workspace.sidebar-collapsed .sidebar-toggle { position: absolute; top: 0; left: 0; margin: 0; white-space: nowrap; }
+.workspace.sidebar-collapsed { grid-template-columns: 1fr; padding-top: 0; }.workspace.sidebar-collapsed .control-panel { display: none; }
 .control-panel, .wall-panel { border: 1px solid var(--line); border-radius: 18px; background: var(--white); box-shadow: var(--shadow); }
 .control-panel { padding: 27px 25px 22px; }.wall-panel { min-width: 0; padding: 27px; display: flex; flex-direction: column; }
 .panel-heading { display: flex; justify-content: space-between; align-items: start; margin-bottom: 20px; }.panel-heading.compact { margin-bottom: 21px; }
@@ -110,9 +113,8 @@ textarea:focus, select:focus, .preset-save-row input:focus { border-color: var(-
 .name-wall.scattered .name-tile { overflow-wrap: normal; }
 .winner-card h2 { white-space: nowrap; overflow-wrap: normal; }
 .name-wall, .name-wall.columnized { min-height: max(560px, var(--wall-height, 560px)); }
-.wall-column { display: flex; min-width: 0; flex-direction: column; gap: 10px; }
-.wall-count-row { display: flex; justify-content: flex-end; }
+.workspace-toolbar { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.workspace-toolbar .sidebar-toggle { margin: 0; }
 .wall-count-badge { display: inline-flex; align-items: baseline; gap: 9px; border: 1px solid #d5e5d2; border-radius: 999px; padding: 5px 12px; color: var(--muted); background: #edf3e9; white-space: nowrap; }
 .wall-count-badge span { font-size: 10px; font-weight: 700; letter-spacing: .1em; }
 .wall-count-badge strong { color: var(--ink); font-family: "Space Grotesk", sans-serif; font-size: clamp(20px, 2vw, 26px); line-height: 1; }
-.workspace.sidebar-collapsed { padding-top: 0; }

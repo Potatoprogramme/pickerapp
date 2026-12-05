@@ -172,7 +172,17 @@
           ></span>
           <span>namewave</span>
         </a>
-        <p class="topbar-note"><span class="live-dot"></span> Ready to pick</p>
+        <div class="topbar-actions">
+          <p class="topbar-note"><span class="live-dot"></span> Ready to pick</p>
+          <button
+            id="fullscreenToggle"
+            class="small-button fullscreen-toggle"
+            type="button"
+            aria-pressed="false"
+          >
+            Enter fullscreen
+          </button>
+        </div>
       </header>
 
       <section class="intro">
@@ -187,7 +197,7 @@
       </section>
 
       <section class="workspace" aria-label="Name picker">
-        <aside id="controlPanel" class="control-panel">
+        <div class="workspace-toolbar">
           <button
             id="sidebarToggle"
             class="sidebar-toggle"
@@ -197,6 +207,12 @@
           >
             Hide controls
           </button>
+          <div class="wall-count-badge" aria-label="Names left">
+            <span>NAMES LEFT</span>
+            <strong id="namesRemaining">00</strong>
+          </div>
+        </div>
+        <aside id="controlPanel" class="control-panel">
           <div class="panel-heading">
             <div>
               <p class="section-label">01 / Participants</p>
@@ -304,37 +320,29 @@
           </button>
         </aside>
 
-        <div class="wall-column">
-          <div class="wall-count-row">
-            <div class="wall-count-badge" aria-label="Names left">
-              <span>NAMES LEFT</span>
-              <strong id="namesRemaining">00</strong>
+        <section class="wall-panel">
+          <div class="wall-toolbar">
+            <div>
+              <p class="section-label">The wall</p>
+              <h2>Everyone's in the mix</h2>
+            </div>
+            <div class="wall-status" id="wallStatus">
+              <span class="status-dot"></span
+              ><span id="statusText">Waiting for names</span>
             </div>
           </div>
-          <section class="wall-panel">
-            <div class="wall-toolbar">
-              <div>
-                <p class="section-label">The wall</p>
-                <h2>Everyone's in the mix</h2>
-              </div>
-              <div class="wall-status" id="wallStatus">
-                <span class="status-dot"></span
-                ><span id="statusText">Waiting for names</span>
-              </div>
+          <div id="nameWall" class="name-wall" aria-live="polite">
+            <div class="empty-state">
+              <span class="empty-icon" aria-hidden="true">✦</span>
+              <strong>Your names will show up here</strong>
+              <span>Add a few participants to get started.</span>
             </div>
-            <div id="nameWall" class="name-wall" aria-live="polite">
-              <div class="empty-state">
-                <span class="empty-icon" aria-hidden="true">✦</span>
-                <strong>Your names will show up here</strong>
-                <span>Add a few participants to get started.</span>
-              </div>
-            </div>
-            <div class="wall-footer">
-              <span><span class="key-hint">SPACE</span> to pick</span>
-              <span id="wallCount">0 participants</span>
-            </div>
-          </section>
-        </div>
+          </div>
+          <div class="wall-footer">
+            <span><span class="key-hint">SPACE</span> to pick / next round</span>
+            <span id="wallCount">0 participants</span>
+          </div>
+        </section>
       </section>
 
       <footer class="footer">

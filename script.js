@@ -22,6 +22,7 @@ const closeWinner = document.querySelector("#closeWinner");
 const nextRoundButton = document.querySelector("#nextRoundButton");
 const toast = document.querySelector("#toast");
 const sidebarToggle = document.querySelector("#sidebarToggle");
+const fullscreenToggle = document.querySelector("#fullscreenToggle");
 
 const STORAGE_KEY = "namewave-participants";
 const PRESETS_KEY = "namewave-presets";
@@ -121,6 +122,19 @@ function updateSidebar() {
   workspace.classList.toggle("sidebar-collapsed", !sidebarOpen);
   sidebarToggle.textContent = sidebarOpen ? "Hide controls" : "Show controls";
   sidebarToggle.setAttribute("aria-expanded", String(sidebarOpen));
+}
+
+function updateFullscreenButton() {
+  const isFullscreen =
+    document.fullscreenElement === document.documentElement;
+  fullscreenToggle.disabled =
+    !document.fullscreenEnabled ||
+    typeof document.documentElement.requestFullscreen !== "function" ||
+    typeof document.exitFullscreen !== "function";
+  fullscreenToggle.textContent = isFullscreen
+    ? "Exit fullscreen"
+    : "Enter fullscreen";
+  fullscreenToggle.setAttribute("aria-pressed", String(isFullscreen));
 }
 
 function stopIdleLights() {
@@ -622,7 +636,20 @@ async function closeDialog() {
 
 window.addEventListener("resize", fitParticipantNames);
 document.fonts.ready.then(fitParticipantNames);
+document.addEventListener("fullscreenchange", updateFullscreenButton);
 
+fullscreenToggle.addEventListener("click", async () => {
+  try {
+    if (document.fullscreenElement) {
+      await document.exitFullscreen();
+    } else {
+      await document.documentElement.requestFullscreen();
+    }
+  } catch (error) {
+    console.error("Could not toggle fullscreen:", error);
+    showToast("Fullscreen could not be changed. Check browser permissions.");
+  }
+});
 namesInput.addEventListener("input", () => {
   participants = parseNames(namesInput.value);
   saveParticipants();
@@ -706,24 +733,20 @@ winnerOverlay.addEventListener("click", (event) => {
 });
 document.addEventListener("keydown", (event) => {
   const activeElement = document.activeElement;
-  const isFormControl =
+  const isTextEntry =
     activeElement instanceof HTMLInputElement ||
     activeElement instanceof HTMLTextAreaElement ||
-    activeElement instanceof HTMLSelectElement ||
-    activeElement instanceof HTMLButtonElement;
-  if (event.code === "Space" && !winnerOverlay.hidden) {
-    if (
-      document.activeElement !== nextRoundButton &&
-      document.activeElement !== closeWinner
-    ) {
+    activeElement instanceof HTMLSelectElement;
+  if (event.code === "Space") {
+    if (!isTextEntry) {
       event.preventDefault();
-      nextRoundButton.click();
+      if (!winnerOverlay.hidden) {
+        nextRoundButton.click();
+      } else {
+        pickButton.click();
+      }
     }
     return;
-  }
-  if (event.code === "Space" && !isFormControl) {
-    event.preventDefault();
-    pickName();
   }
   if (event.key === "Escape" && !winnerOverlay.hidden) closeDialog();
 });
@@ -759,6 +782,7 @@ if (
 }
 layoutToggle.checked = layoutMode === "scattered";
 updateSidebar();
+updateFullscreenButton();
 durationOutput.textContent = `${durationInput.value} sec`;
 namesInput.value = participants.join("\n");
 renderPresets();
